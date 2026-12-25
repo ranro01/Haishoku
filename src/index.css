@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-cream: #F6F1E7;
+  --color-beige: #EAE0D0;
+  --color-charcoal: #1C1B1A;
+  --color-navy: #1B2A4A;
+  --color-olive: #4A5D3F;
+  --color-burgundy: #6B2737;
+  --color-maroon: #521822;
+}
+
+:root {
+  --accent-color: #1B2A4A;
+  --accent-soft: rgba(27, 42, 74, 0.12);
+  --accent-border: rgba(27, 42, 74, 0.24);
+}
+
+html {
+  background-color: #F6F1E7;
+  color: #1C1B1A;
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+}
+
+/* Subtle paper monograph grain overlay */
+.paper-grain {
+  background-image: radial-gradient(rgba(28, 27, 26, 0.035) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.editorial-rule {
+  border-color: var(--accent-border);
+  transition: border-color 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.accent-transition {
+  transition:
+    color 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Hide scrollbars cleanly where horizontal swatch strips scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

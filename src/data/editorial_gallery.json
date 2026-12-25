@@ -1,0 +1,744 @@
+[
+  {
+    "id": "paris",
+    "src": "/editorial/paris.jpg",
+    "title": "Rue Saint-Honore",
+    "caption": "Paris",
+    "category": "Paris"
+  },
+  {
+    "id": "ocean",
+    "src": "/editorial/ocean.jpg",
+    "title": "Mediterranean Ripples",
+    "caption": "Coast",
+    "category": "Coast"
+  },
+  {
+    "id": "linen",
+    "src": "/editorial/linen.jpg",
+    "title": "Unbleached Linen Shirt",
+    "caption": "Fashion",
+    "category": "Fashion"
+  },
+  {
+    "id": "coat",
+    "src": "/editorial/coat.jpg",
+    "title": "Boteh Wool Coat",
+    "caption": "Fashion",
+    "category": "Fashion"
+  },
+  {
+    "id": "sunglasses",
+    "src": "/editorial/sunglasses.jpg",
+    "title": "Tortoiseshell & Linen",
+    "caption": "Accessories",
+    "category": "Accessories"
+  },
+  {
+    "id": "interior",
+    "src": "/editorial/interior.jpg",
+    "title": "Sunlit Salon Study",
+    "caption": "Interior",
+    "category": "Interior"
+  },
+  {
+    "id": "cma-125929",
+    "src": "/editorial/gallery/cma-125929.jpg",
+    "title": "The Costermonger",
+    "caption": "1899",
+    "category": "Paris"
+  },
+  {
+    "id": "cma-103832",
+    "src": "/editorial/gallery/cma-103832.jpg",
+    "title": "Scarf",
+    "caption": "1800s",
+    "category": "Coast"
+  },
+  {
+    "id": "cma-163633",
+    "src": "/editorial/gallery/cma-163633.jpg",
+    "title": "Woman's Bridal Dress, Dragon Jacket",
+    "caption": "1800s",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-114461",
+    "src": "/editorial/gallery/cma-114461.jpg",
+    "title": "Silk Shawl",
+    "caption": "1800s",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-691427",
+    "src": "/editorial/gallery/cma-691427.jpg",
+    "title": "Pastries, Talmouses, All Hot",
+    "caption": "c. 1737",
+    "category": "Paris"
+  },
+  {
+    "id": "cma-299308",
+    "src": "/editorial/gallery/cma-299308.jpg",
+    "title": "Yang Guifei Leaving the Bath",
+    "caption": "1700s",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-125924",
+    "src": "/editorial/gallery/cma-125924.jpg",
+    "title": "Street Corner",
+    "caption": "1899",
+    "category": "Paris"
+  },
+  {
+    "id": "cma-106564",
+    "src": "/editorial/gallery/cma-106564.jpg",
+    "title": "Paris Gate",
+    "caption": "c. 1923",
+    "category": "Paris"
+  },
+  {
+    "id": "cma-164966",
+    "src": "/editorial/gallery/cma-164966.jpg",
+    "title": "Op\u00e9ra (Rostral Column)",
+    "caption": "c. 1875",
+    "category": "Paris"
+  },
+  {
+    "id": "cma-98129",
+    "src": "/editorial/gallery/cma-98129.jpg",
+    "title": "Headcloth (Yakan seputangan)",
+    "caption": "c. early 1900s",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-125926",
+    "src": "/editorial/gallery/cma-125926.jpg",
+    "title": "Street Scene from Above",
+    "caption": "1899",
+    "category": "Paris"
+  },
+  {
+    "id": "cma-152699",
+    "src": "/editorial/gallery/cma-152699.jpg",
+    "title": "Red-Figure Fish Plate: Octopi, Mullet, Bream, Shellfish",
+    "caption": "c. 340\u2013330 BCE",
+    "category": "Coast"
+  },
+  {
+    "id": "cma-452645",
+    "src": "/editorial/gallery/cma-452645.jpg",
+    "title": "Arc de Triomphe de l'Etoile, Paris",
+    "caption": "c. 1860s",
+    "category": "Paris"
+  },
+  {
+    "id": "cma-153753",
+    "src": "/editorial/gallery/cma-153753.jpg",
+    "title": "An Effect of the Sun, Normandy",
+    "caption": "c. 1856",
+    "category": "Coast"
+  },
+  {
+    "id": "cma-95272",
+    "src": "/editorial/gallery/cma-95272.jpg",
+    "title": "Gardener's House at Antibes",
+    "caption": "1888",
+    "category": "Coast"
+  },
+  {
+    "id": "cma-136289",
+    "src": "/editorial/gallery/cma-136289.jpg",
+    "title": "The Triumph of Eternity (from Chateau de Chaumont set)",
+    "caption": "1512\u201315",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-171144",
+    "src": "/editorial/gallery/cma-171144.jpg",
+    "title": "Prestige robe (riga)",
+    "caption": "late 1800s\u2013by 1910",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-133270",
+    "src": "/editorial/gallery/cma-133270.jpg",
+    "title": "Paris Gate",
+    "caption": "c. 1923",
+    "category": "Paris"
+  },
+  {
+    "id": "cma-125581",
+    "src": "/editorial/gallery/cma-125581.jpg",
+    "title": "Calligraphy",
+    "caption": "c. 1596",
+    "category": "Coast"
+  },
+  {
+    "id": "cma-163634",
+    "src": "/editorial/gallery/cma-163634.jpg",
+    "title": "Woman's Bridal Dress, Pleated Skirt",
+    "caption": "1800s",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-152229",
+    "src": "/editorial/gallery/cma-152229.jpg",
+    "title": "Rue de la Montagne-Sainte-Genevi\u00e8ve",
+    "caption": "1898",
+    "category": "Paris"
+  },
+  {
+    "id": "cma-163632",
+    "src": "/editorial/gallery/cma-163632.jpg",
+    "title": "Woman's Bridal Dress: Dragon Jacket, Pleated Skirt, Tabard",
+    "caption": "1800s",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-124092",
+    "src": "/editorial/gallery/cma-124092.jpg",
+    "title": "Portrait of a Woman",
+    "caption": "c. 1665",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-136759",
+    "src": "/editorial/gallery/cma-136759.jpg",
+    "title": "One Hundred Children at Play",
+    "caption": "1100s\u20131200s",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-137259",
+    "src": "/editorial/gallery/cma-137259.jpg",
+    "title": "Mme L . . . (Laure Borreau)",
+    "caption": "1863",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-125922",
+    "src": "/editorial/gallery/cma-125922.jpg",
+    "title": "Street Corner Seen from Above",
+    "caption": "1899",
+    "category": "Paris"
+  },
+  {
+    "id": "cma-111410",
+    "src": "/editorial/gallery/cma-111410.jpg",
+    "title": "Fragment of a Woodblock Print on Linen",
+    "caption": "1200s\u20131300s",
+    "category": "Coast"
+  },
+  {
+    "id": "cma-703448",
+    "src": "/editorial/gallery/cma-703448.jpg",
+    "title": "Wrapper (Lamba Akotifahana)",
+    "caption": "1860\u201390",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-143826",
+    "src": "/editorial/gallery/cma-143826.jpg",
+    "title": "Fragment with falconer riding a bull in a rondel",
+    "caption": "1000s\u20131100s (radiocarbon date, 95% p",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-163635",
+    "src": "/editorial/gallery/cma-163635.jpg",
+    "title": "Woman's Bridal Dress, Tabard",
+    "caption": "1800s",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-125920",
+    "src": "/editorial/gallery/cma-125920.jpg",
+    "title": "Street at Evening in the Rain",
+    "caption": "1899",
+    "category": "Paris"
+  },
+  {
+    "id": "cma-153786",
+    "src": "/editorial/gallery/cma-153786.jpg",
+    "title": "Rue Saint-Lazare, Paris",
+    "caption": "1897",
+    "category": "Paris"
+  },
+  {
+    "id": "cma-159372",
+    "src": "/editorial/gallery/cma-159372.jpg",
+    "title": "Child\u2019s Coat with Ducks in Pearl Medallions",
+    "caption": "700s",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-159371",
+    "src": "/editorial/gallery/cma-159371.jpg",
+    "title": "A Child\u2019s Coat with Ducks in Pearl Medallions and a Child's Pants",
+    "caption": "700s",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-98877",
+    "src": "/editorial/gallery/cma-98877.jpg",
+    "title": "Inner Coat for the Royal Ceremonial Costume",
+    "caption": "late 1800s\u2013early 1900s",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-97717",
+    "src": "/editorial/gallery/cma-97717.jpg",
+    "title": "Coat",
+    "caption": "early 1900s",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-122570",
+    "src": "/editorial/gallery/cma-122570.jpg",
+    "title": "Millefleurs Tapestry with Medici Coat of Arms",
+    "caption": "1520s",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-95645",
+    "src": "/editorial/gallery/cma-95645.jpg",
+    "title": "Han Woman's Coat",
+    "caption": "late 1800s",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-115730",
+    "src": "/editorial/gallery/cma-115730.jpg",
+    "title": "Man's Morning Coat",
+    "caption": "1700\u20131750",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-97727",
+    "src": "/editorial/gallery/cma-97727.jpg",
+    "title": "Embroidered Coat",
+    "caption": "1800s",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-95659",
+    "src": "/editorial/gallery/cma-95659.jpg",
+    "title": "Lord Chancellor's Burse (Purse) with Royal Cypher and Coat of Arms o",
+    "caption": "1700s",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-134382",
+    "src": "/editorial/gallery/cma-134382.jpg",
+    "title": "Uncut Sleeve Turnbacks for Manchu Woman's Coat",
+    "caption": "1900\u20131950",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-95646",
+    "src": "/editorial/gallery/cma-95646.jpg",
+    "title": "Coat",
+    "caption": "late 1880s",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-129250",
+    "src": "/editorial/gallery/cma-129250.jpg",
+    "title": "Panel: Spring",
+    "caption": "c. 1715",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-159373",
+    "src": "/editorial/gallery/cma-159373.jpg",
+    "title": "Prince's trousers and lining",
+    "caption": "700s",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-143206",
+    "src": "/editorial/gallery/cma-143206.jpg",
+    "title": "Portrait of Cardinal Guillaume Dubois",
+    "caption": "1723",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-147573",
+    "src": "/editorial/gallery/cma-147573.jpg",
+    "title": "The Eight Hosts of Deva, Naga, and Yakshi",
+    "caption": "1454",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-108512",
+    "src": "/editorial/gallery/cma-108512.jpg",
+    "title": "Textile with field of poppies on a golden ground",
+    "caption": "1600\u20131750",
+    "category": "India"
+  },
+  {
+    "id": "cma-95776",
+    "src": "/editorial/gallery/cma-95776.jpg",
+    "title": "Jat Woman's Dress",
+    "caption": "1800s",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-107869",
+    "src": "/editorial/gallery/cma-107869.jpg",
+    "title": "Fragment of Striped Panel",
+    "caption": "1900",
+    "category": "India"
+  },
+  {
+    "id": "cma-131761",
+    "src": "/editorial/gallery/cma-131761.jpg",
+    "title": "Bastille Day",
+    "caption": "1892",
+    "category": "Paris"
+  },
+  {
+    "id": "cma-95615",
+    "src": "/editorial/gallery/cma-95615.jpg",
+    "title": "Mandarin Coat",
+    "caption": "late 1700s",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-148984",
+    "src": "/editorial/gallery/cma-148984.jpg",
+    "title": "Silk with Dogs and Birds amid Vines",
+    "caption": "1350\u20131400",
+    "category": "India"
+  },
+  {
+    "id": "cma-95470",
+    "src": "/editorial/gallery/cma-95470.jpg",
+    "title": "Rumal with Vishnu temple and subsidiary shrines",
+    "caption": "1700s",
+    "category": "India"
+  },
+  {
+    "id": "cma-95648",
+    "src": "/editorial/gallery/cma-95648.jpg",
+    "title": "Spread with floral medallion pattern",
+    "caption": "1700s",
+    "category": "India"
+  },
+  {
+    "id": "cma-144672",
+    "src": "/editorial/gallery/cma-144672.jpg",
+    "title": "Bedspread",
+    "caption": "1600s\u20131700s",
+    "category": "India"
+  },
+  {
+    "id": "cma-154811",
+    "src": "/editorial/gallery/cma-154811.jpg",
+    "title": "Portico of the Ch\u00e2teau d'Anet, now at the \u00c9cole des Beaux-Arts, Pari",
+    "caption": "1851",
+    "category": "Paris"
+  },
+  {
+    "id": "cma-107205",
+    "src": "/editorial/gallery/cma-107205.jpg",
+    "title": "Half of a \"Sampot\" (Skirt Cloth)",
+    "caption": "1800s\u2013early 1900s",
+    "category": "India"
+  },
+  {
+    "id": "cma-95788",
+    "src": "/editorial/gallery/cma-95788.jpg",
+    "title": "Cap",
+    "caption": "1800s",
+    "category": "India"
+  },
+  {
+    "id": "cma-95451",
+    "src": "/editorial/gallery/cma-95451.jpg",
+    "title": "Silk Veil",
+    "caption": "1800s - early 1900s",
+    "category": "India"
+  },
+  {
+    "id": "cma-108046",
+    "src": "/editorial/gallery/cma-108046.jpg",
+    "title": "Part of a sari",
+    "caption": "1700s\u20131800s",
+    "category": "India"
+  },
+  {
+    "id": "cma-109226",
+    "src": "/editorial/gallery/cma-109226.jpg",
+    "title": "Shaped horse trapping",
+    "caption": "1600s",
+    "category": "India"
+  },
+  {
+    "id": "cma-164627",
+    "src": "/editorial/gallery/cma-164627.jpg",
+    "title": "Lotus-blossom petal canopy",
+    "caption": "c. 1600",
+    "category": "India"
+  },
+  {
+    "id": "cma-107179",
+    "src": "/editorial/gallery/cma-107179.jpg",
+    "title": "Wall Hanging or Ceiling Canopy",
+    "caption": "early 1900s",
+    "category": "India"
+  },
+  {
+    "id": "cma-95186",
+    "src": "/editorial/gallery/cma-95186.jpg",
+    "title": "Venus tells Aeneas and his friend Achates to go to Carthage",
+    "caption": "1679",
+    "category": "Fashion"
+  },
+  {
+    "id": "cma-156118",
+    "src": "/editorial/gallery/cma-156118.jpg",
+    "title": "Makaras, Phoenixes and Flowers",
+    "caption": "1200s",
+    "category": "India"
+  },
+  {
+    "id": "cma-132821",
+    "src": "/editorial/gallery/cma-132821.jpg",
+    "title": "Princess and attendant in trompe l\u2019oeil window",
+    "caption": "c. 1765",
+    "category": "India"
+  },
+  {
+    "id": "cma-119782",
+    "src": "/editorial/gallery/cma-119782.jpg",
+    "title": "Silk Patolu Sari",
+    "caption": "1800s",
+    "category": "India"
+  },
+  {
+    "id": "cma-107865",
+    "src": "/editorial/gallery/cma-107865.jpg",
+    "title": "Cover for a Jain Manuscript",
+    "caption": "c. 1800",
+    "category": "India"
+  },
+  {
+    "id": "cma-140434",
+    "src": "/editorial/gallery/cma-140434.jpg",
+    "title": "Standing Figure of a Beauty",
+    "caption": "c. 1690",
+    "category": "Textile"
+  },
+  {
+    "id": "cma-447759",
+    "src": "/editorial/gallery/cma-447759.jpg",
+    "title": "Vase with Plum Blossoms",
+    "caption": "1914\u201346",
+    "category": "Textile"
+  },
+  {
+    "id": "cma-152531",
+    "src": "/editorial/gallery/cma-152531.jpg",
+    "title": "Child Reaching for a Fishbowl",
+    "caption": "c. mid 1720s",
+    "category": "Textile"
+  },
+  {
+    "id": "cma-98293",
+    "src": "/editorial/gallery/cma-98293.jpg",
+    "title": "Courtesan",
+    "caption": "early 1700s",
+    "category": "Textile"
+  },
+  {
+    "id": "cma-123111",
+    "src": "/editorial/gallery/cma-123111.jpg",
+    "title": "Courtesan Beside Kimono Rack",
+    "caption": "1787\u20131867",
+    "category": "Textile"
+  },
+  {
+    "id": "cma-97228",
+    "src": "/editorial/gallery/cma-97228.jpg",
+    "title": "Inro (Case) with Squirrels in Grapevines",
+    "caption": "1700\u20131868",
+    "category": "Textile"
+  },
+  {
+    "id": "cma-160470",
+    "src": "/editorial/gallery/cma-160470.jpg",
+    "title": "Courtesan Seated on a Bench Enjoying the Evening Cool in Summer",
+    "caption": "1615\u20131868",
+    "category": "Textile"
+  },
+  {
+    "id": "cma-135181",
+    "src": "/editorial/gallery/cma-135181.jpg",
+    "title": "Chrysanthemums by a Stream",
+    "caption": "c. 1715\u201330 or later",
+    "category": "Textile"
+  },
+  {
+    "id": "cma-135180",
+    "src": "/editorial/gallery/cma-135180.jpg",
+    "title": "Chrysanthemums by a Stream",
+    "caption": "c. 1715\u201330 or later",
+    "category": "Textile"
+  },
+  {
+    "id": "cma-135182",
+    "src": "/editorial/gallery/cma-135182.jpg",
+    "title": "Chrysanthemums by a Stream",
+    "caption": "c. 1715\u201330 or after",
+    "category": "Textile"
+  },
+  {
+    "id": "cma-103296",
+    "src": "/editorial/gallery/cma-103296.jpg",
+    "title": "The Courtesan Takihime and Attendants (from the series New Patterns ",
+    "caption": "1795",
+    "category": "Textile"
+  },
+  {
+    "id": "cma-522649",
+    "src": "/editorial/gallery/cma-522649.jpg",
+    "title": "Untitled (white woman in Japanese kimono with fan)",
+    "caption": "1890s",
+    "category": "Textile"
+  },
+  {
+    "id": "cma-142716",
+    "src": "/editorial/gallery/cma-142716.jpg",
+    "title": "Hinds House Window",
+    "caption": "c. 1900",
+    "category": "Interior"
+  },
+  {
+    "id": "cma-112650",
+    "src": "/editorial/gallery/cma-112650.jpg",
+    "title": "At the Window II",
+    "caption": "c. 1923",
+    "category": "Interior"
+  },
+  {
+    "id": "cma-114751",
+    "src": "/editorial/gallery/cma-114751.jpg",
+    "title": "Self-Portrait Drawing at a Window",
+    "caption": "1648",
+    "category": "Interior"
+  },
+  {
+    "id": "cma-677042",
+    "src": "/editorial/gallery/cma-677042.jpg",
+    "title": "The Holy Family in an Interior",
+    "caption": "1643",
+    "category": "Interior"
+  },
+  {
+    "id": "cma-111072",
+    "src": "/editorial/gallery/cma-111072.jpg",
+    "title": "The Prodigal Son:  Riotous Living",
+    "caption": "1635",
+    "category": "Interior"
+  },
+  {
+    "id": "cma-314475",
+    "src": "/editorial/gallery/cma-314475.jpg",
+    "title": "A King Making Love in the Harem",
+    "caption": "c. 1720\u201330",
+    "category": "Interior"
+  },
+  {
+    "id": "cma-171436",
+    "src": "/editorial/gallery/cma-171436.jpg",
+    "title": "Leaf from a Book of Hours: The Annunciation",
+    "caption": "1470s",
+    "category": "Interior"
+  },
+  {
+    "id": "cma-693397",
+    "src": "/editorial/gallery/cma-693397.jpg",
+    "title": "An Old Man Seated at a Table, His Head Resting on His Right Hand (re",
+    "caption": "c. 1640s\u201350s",
+    "category": "Interior"
+  },
+  {
+    "id": "cma-693399",
+    "src": "/editorial/gallery/cma-693399.jpg",
+    "title": "The Healing of Tobit (verso)",
+    "caption": "c. 1630s",
+    "category": "Interior"
+  },
+  {
+    "id": "cma-146211",
+    "src": "/editorial/gallery/cma-146211.jpg",
+    "title": "Lions and Tigers in Peony and Bamboo",
+    "caption": "1668",
+    "category": "Interior"
+  },
+  {
+    "id": "cma-135382",
+    "src": "/editorial/gallery/cma-135382.jpg",
+    "title": "The Red Kerchief",
+    "caption": "c. 1868\u201373",
+    "category": "Impressionist"
+  },
+  {
+    "id": "cma-136510",
+    "src": "/editorial/gallery/cma-136510.jpg",
+    "title": "Water Lilies (Agapanthus)",
+    "caption": "c. 1915\u201326",
+    "category": "Impressionist"
+  },
+  {
+    "id": "cma-130391",
+    "src": "/editorial/gallery/cma-130391.jpg",
+    "title": "Spring Flowers",
+    "caption": "1864",
+    "category": "Impressionist"
+  },
+  {
+    "id": "cma-125234",
+    "src": "/editorial/gallery/cma-125234.jpg",
+    "title": "Low Tide at Pourville, near Dieppe, 1882",
+    "caption": "1882",
+    "category": "Impressionist"
+  },
+  {
+    "id": "cma-150069",
+    "src": "/editorial/gallery/cma-150069.jpg",
+    "title": "Claude Monet",
+    "caption": "late 1800s-early 1900s",
+    "category": "Impressionist"
+  },
+  {
+    "id": "cma-157104",
+    "src": "/editorial/gallery/cma-157104.jpg",
+    "title": "The Seine at Bas-Meudon",
+    "caption": "1865",
+    "category": "Impressionist"
+  },
+  {
+    "id": "cma-444535",
+    "src": "/editorial/gallery/cma-444535.jpg",
+    "title": "Portrait of Renoir",
+    "caption": "1867",
+    "category": "Impressionist"
+  },
+  {
+    "id": "cma-452654",
+    "src": "/editorial/gallery/cma-452654.jpg",
+    "title": "View of Ste-Adrese Beach with the Dumont Baths",
+    "caption": "1856",
+    "category": "Impressionist"
+  },
+  {
+    "id": "cma-128363",
+    "src": "/editorial/gallery/cma-128363.jpg",
+    "title": "Villerville Seen from Le Ratier",
+    "caption": "1855",
+    "category": "Impressionist"
+  }
+]
