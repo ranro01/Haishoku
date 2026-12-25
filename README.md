@@ -44,8 +44,3 @@ npm run build
 python tests/test_ml_pipeline.py
 ```
 
-## Deploying to Vercel
-
-1. Push this repository to GitHub (or connect directly via Vercel CLI: `npx vercel`).
-2. Vercel auto-detects Vite (`vercel.json` sets `npm run build` → `dist/`).
-3. No environment variables or API keys are required.
